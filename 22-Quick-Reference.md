@@ -183,7 +183,7 @@ Where `flow.tcl` contains the mini flow above. Ensure your `tech.lef`, `stdcell.
 ## 7. Cross-links
 
 - [[08-Static-Timing-Analysis]]
-- [[09-Timing-Constraints]]
+- [[09 Timing Constraints]]
 - [[17-Clock-Tree-Synthesis]]
 - [[18-Routing]]
 - [[19-Physical-Verification-and-Signoff]]

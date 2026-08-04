@@ -603,5 +603,5 @@ Optimized:   1 multiplier + muxes → Area = 7,546 (~46% reduction)
 - [[10-Technology-Mapping]]: Map optimized logic to standard cells
 - [[11-Timing-Driven-Optimization]]: Gate sizing, buffering, retiming (post-mapping optimization)
 - [[06-Formal-Verification]]: Equivalence checking (verify optimizations preserve functionality)
-- [[07-Technology-Libraries]]: Library characterization (area/delay models used in optimization)
+- [[07 - Technology Libraries, Constraints, Mapping]]: Library characterization (area/delay models used in optimization)
 - [[08-Static-Timing-Analysis]]: Timing analysis (evaluate delay after optimization)

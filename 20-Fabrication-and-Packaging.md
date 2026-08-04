@@ -18,7 +18,7 @@ After completing the design flow (idea → RTL → GDS), the layout must be fabr
 
 ---
 
-## 1. Mask Fabrication (Lec09)
+## 1. Mask Fabrication
 
 ### 1.1 What is a Mask?
 
@@ -75,7 +75,7 @@ After completing the design flow (idea → RTL → GDS), the layout must be fabr
 
 ---
 
-## 2. Resolution Enhancement Techniques (RET) (Lec09)
+## 2. Resolution Enhancement Techniques (RET)
 
 ### 2.1 The Sub-Wavelength Challenge
 
@@ -455,7 +455,7 @@ DL = (Bad chips passing test / Total chips passing test) × 1,000,000
 ### 7.2 Burn-in
 
 - **Process:** Subject chips to high voltage and temperature
-- **Purpose:** Expose latent defects
+- **Purpose:** Expose latent defects (defects that take time to take effect)
 - **Benefit:** Improve long-term reliability
 - **Mechanism:** Accelerate failure of weak chips
 - **Typical conditions:** Elevated temperature (e.g., 125°C), elevated voltage
@@ -484,52 +484,3 @@ DL = (Bad chips passing test / Total chips passing test) × 1,000,000
 - Prevent similar defects in future fabrication
 
 **Goal:** Continuous improvement of yield and quality
-
----
-
-## 8. Key Takeaways
-
-1. **RET is essential:** OPC and multi-patterning critical for sub-wavelength lithography
-2. **Mask fabrication is complex:** Data prep, writing, QA, and protection all critical
-3. **Wafer fab has two phases:** FEOL (devices) and BEOL (interconnects)
-4. **Defects are inevitable:** Statistical variations, particles, and tolerances cause defects
-5. **Yield economics matter:** Die area, defect density, and clustering determine profitability
-6. **Testing ≠ Verification:** Verification checks design correctness; testing checks manufacturing quality
-7. **DFT enables testing:** Must design for testability during RTL to GDS flow
-8. **Test quality metrics:** Fault coverage (>99%) and defect level (<500 PPM) measure effectiveness
-9. **Packaging matters:** Not just protection—affects electrical, thermal, and mechanical performance
-10. **Multi-stage testing:** Wafer probe → package → final test → burn-in ensures quality
-11. **Binning enables flexibility:** Same design supports multiple market segments
-
----
-
-## Tools
-
-- **OPC engines:** Calibre nmOPC, Proteus OPC
-- **Mask writers:** Laser and e-beam mask writing systems
-- **Inspection systems:** Mask defect inspection
-- **Test equipment:** Automatic Test Equipment (ATE), wafer probers, final test systems
-- **ATPG tools:** Automatic Test Pattern Generation for DFT
-- **Fault simulators:** Compute fault coverage metrics
-
----
-
-## Common Pitfalls
-
-- **Skipping OPC:** Results in distorted wafer features and yield loss
-- **Ignoring yield during design:** Large die area → low yield → unprofitable
-- **Insufficient DFT:** Difficult/impossible to test manufactured chips
-- **Low fault coverage:** Defective chips escape to customers (high defect level)
-- **Poor thermal design:** Inadequate heat dissipation in package leads to overheating
-- **Inadequate pin planning:** Creates signal integrity issues
-- **Insufficient test coverage:** Defects escape to customers
-- **Ignoring manufacturability:** Layout patterns that are difficult to fabricate
-- **Neglecting clustering effects:** Yield estimates inaccurate without considering defect distribution
-
----
-
-## Further Reading
-
-- [[13-Design-for-Test]]: DFT techniques and scan design
-- [[14-Physical-Design-Basics]]: Interconnect and BEOL context
-- [[19-Physical-Verification-and-Signoff]]: Pre-fab verification steps

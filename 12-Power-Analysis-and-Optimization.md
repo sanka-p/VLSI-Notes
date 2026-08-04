@@ -2,7 +2,7 @@
 
 > **Chapter Overview:** Power comprises dynamic (switching + short-circuit) and static (leakage) components. This chapter explains the models and flows for estimating power and practical techniques to reduce it—DVFS, power gating, clock gating, and resizing—with tool-based checks.
 
-**Prerequisites:** [[07-Technology-Libraries]], [[08-Static-Timing-Analysis]]  
+**Prerequisites:** [[07 - Technology Libraries, Constraints, Mapping]], [[08-Static-Timing-Analysis]]  
 **Related Topics:** [[11-Timing-Driven-Optimization]], [[21-EDA-Tools-and-Tutorials]]
 
 ---

@@ -645,7 +645,7 @@ endmodule
 ## Further Reading
 
 - [[05-Logic-Optimization]]: Two-level, multi-level, FSM optimization techniques
-- [[07-Technology-Libraries]]: Library characterization, timing models, NLDM format
+- [[07 - Technology Libraries, Constraints, Mapping]]: Library characterization, timing models, NLDM format
 - [[10-Technology-Mapping]]: Detailed mapping algorithms, PPA trade-offs
 - [[11-Timing-Driven-Optimization]]: Gate sizing, buffering, retiming post-synthesis
 - [[02-Hardware-Description-Languages]]: Verilog constructs, simulation semantics
